@@ -1,0 +1,23 @@
+# Bun configuration file
+# https://bun.sh/docs/runtime/bunfig
+
+[install]
+# Uncomment to use a specific registry
+# registry = "https://registry.npmjs.org"
+
+# Cache packages for faster subsequent installs
+cache = true
+
+# Use exact versions (recommended for production)
+exact = false
+
+[install.scopes]
+# Add scoped registry configurations here if needed
+
+[test]
+# Test configuration
+preload = []
+
+[run]
+# Automatically restart on file changes (for dev scripts)
+# watch = true
